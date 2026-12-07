@@ -1,0 +1,10 @@
+# Intellij Idea
+.idea
+*/.idea
+
+# Vscode
+.vscode
+*/.vscode
+
+# Advent of Code Specific
+*/input.*
